@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">JorgeBianco</string>
+    <string name="title_activity_main">JorgeBianco</string>
+    <string name="package_name">com.jorgebianco.catalogo</string>
+    <string name="custom_url_scheme">com.jorgebianco.catalogo</string>
+</resources>

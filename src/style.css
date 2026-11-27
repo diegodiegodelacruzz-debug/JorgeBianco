@@ -1,0 +1,283 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Montserrat', sans-serif;
+  color: #eee9df;
+  background: #10100f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --gold: #c9a45e;
+  --gold-light: #ead29c;
+  --muted: #aaa397;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 75px; }
+body { margin: 0; min-width: 320px; background: #10100f; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+
+.top { background: #080808; }
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 310px;
+  object-fit: contain;
+  object-position: center;
+  background: #050505;
+}
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding: 16px 12px;
+  border-top: 1px solid #725a32;
+  border-bottom: 1px solid #725a32;
+  background: #11100e;
+}
+.navigation a {
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  color: #d8c9a8;
+  transition: color .25s;
+}
+.navigation a:hover { color: white; }
+
+.hero {
+  min-height: 610px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 22px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at center, rgba(119,86,39,.22), transparent 60%),
+    linear-gradient(120deg,#171613,#090909 55%,#201b12);
+  overflow: hidden;
+}
+.hero:before, .hero:after {
+  content: '';
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(201,164,94,.13);
+  transform: rotate(45deg);
+}
+.hero:before { left: -190px; top: 10%; }
+.hero:after { right: -190px; bottom: 5%; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg,transparent,rgba(0,0,0,.18),transparent); }
+.hero-content { position: relative; z-index: 1; max-width: 850px; }
+.eyebrow {
+  display: block;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  line-height: 1.8;
+}
+h1,h2 {
+  font-family: 'Cormorant Garamond',serif;
+  font-weight: 500;
+  line-height: 1.02;
+}
+.hero h1 { font-size: clamp(43px,8vw,82px); margin: 22px 0; }
+h1 em,h2 em { color: var(--gold-light); font-style: normal; }
+.hero p,.section-heading p,.intro p,.cta-section p {
+  color: #c3bdb1;
+  font-size: 14px;
+  line-height: 2;
+  font-weight: 300;
+}
+.hero p { max-width: 610px; margin: 0 auto 30px; }
+.gold-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 17px 25px;
+  color: #17130c;
+  background: linear-gradient(115deg,#b18a49,#f0d9a4,#b18a49);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  transition: transform .25s, filter .25s;
+}
+.gold-button:hover { transform: translateY(-3px); filter: brightness(1.13); }
+.hero-note { margin-top: 42px; color: #a89a7e; font-size: 9px; letter-spacing: 2px; }
+
+.section { padding: 90px max(22px,calc((100% - 1160px)/2)); }
+.intro { text-align: center; max-width: 1000px; margin: auto; }
+h2 { font-size: clamp(36px,6vw,58px); margin: 18px 0 24px; }
+.intro p { max-width: 790px; margin: 12px auto; }
+.featured { background: #171613; text-align: center; }
+.section-heading { max-width: 790px; margin: 0 auto 38px; text-align: center; }
+.section-heading p { margin: 0 auto; }
+.feature-image {
+  display: block;
+  width: 100%;
+  max-width: 1000px;
+  max-height: 590px;
+  object-fit: contain;
+  margin: 0 auto;
+  cursor: zoom-in;
+  background: #0c0c0b;
+}
+.feature-caption { color: var(--gold); font-size: 10px; letter-spacing: 3px; margin-top: 20px; }
+
+.category { padding: 68px 0; border-bottom: 1px solid #393126; scroll-margin-top: 65px; }
+.category:nth-child(even) { background: #141310; }
+.category .section-heading h2 { font-size: clamp(34px,5vw,48px); }
+.product-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 25px; }
+.product-card {
+  background: #1b1a17;
+  border: 1px solid #403628;
+  padding: 20px;
+  min-width: 0;
+}
+.product-title {
+  font-family: 'Cormorant Garamond',serif;
+  color: var(--gold-light);
+  font-size: 27px;
+  text-align: center;
+  margin-bottom: 18px;
+}
+.product-gallery {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 10px;
+}
+.product-image {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: #10100f;
+  cursor: zoom-in;
+  transition: transform .3s;
+}
+.product-image:hover { transform: scale(1.025); }
+.product-link {
+  display: block;
+  border-top: 1px solid #51432e;
+  margin-top: 18px;
+  padding-top: 17px;
+  text-align: center;
+  color: var(--gold-light);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+.video-section { background: #171613; }
+.video-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 22px; }
+.video-card { background: #0c0c0b; border: 1px solid #59472c; padding: 10px; }
+.video-card video { display: block; width: 100%; aspect-ratio: 16/9; background: black; }
+.video-label { padding: 13px 5px 5px; color: var(--gold-light); font-size: 10px; letter-spacing: 2px; }
+.video-label span { float: right; color: #95856b; font-size: 9px; }
+
+.cta-section {
+  text-align: center;
+  padding: 90px 22px;
+  background: radial-gradient(ellipse at center,#302516,#11100e 70%);
+  border-top: 1px solid #70562e;
+  border-bottom: 1px solid #70562e;
+}
+.cta-section h2 { font-size: clamp(38px,6vw,62px); }
+.cta-section p { max-width: 680px; margin: 0 auto 30px; }
+
+.contact { text-align: center; }
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 18px;
+  margin: 42px 0;
+}
+.contact-grid > div { padding: 24px 12px; border: 1px solid #51432e; background: #171613; }
+.contact-grid span { display: block; color: var(--gold); font-size: 9px; letter-spacing: 2px; margin-bottom: 13px; }
+.contact-grid strong,.contact-grid a { font-size: 13px; line-height: 1.9; font-weight: 500; }
+
+footer { padding: 35px 20px; text-align: center; background: #070707; border-top: 1px solid #51432e; }
+footer img { width: min(100%,430px); height: auto; object-fit: contain; }
+footer p { color: #c6b99f; font-size: 11px; }
+footer span { color: #8d7955; font-size: 9px; letter-spacing: 2px; }
+
+.whatsapp-float {
+  position: fixed;
+  z-index: 20;
+  bottom: 22px;
+  right: 19px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #20bd68;
+  color: white;
+  font-size: 34px;
+  box-shadow: 0 4px 25px #0009;
+}
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(0,0,0,.95);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 100%; max-height: 88vh; object-fit: contain; }
+.lightbox-close {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 42px;
+}
+
+@media(max-width:700px) {
+  .brand-logo { max-height: none; }
+  .navigation { gap: 15px 19px; padding: 15px 10px; }
+  .navigation a { font-size: 9px; letter-spacing: 1px; }
+  .hero { min-height: 550px; padding: 70px 23px; }
+  .hero h1 { font-size: 47px; }
+  .section { padding: 65px 18px; }
+  .product-grid { grid-template-columns: 1fr; gap: 18px; }
+  .product-image { height: 185px; }
+  .video-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .category { padding: 55px 0; }
+}
+@media(min-width:701px) {
+  .catalog { padding-left: max(22px,calc((100% - 1160px)/2)); padding-right: max(22px,calc((100% - 1160px)/2)); }
+}
+
+.instagram-contact a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #d6ad62;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+
+
+
+
+.instagram-icon {
+  width: 34px;
+  height: 34px;
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
