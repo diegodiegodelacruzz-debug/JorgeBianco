@@ -11,9 +11,9 @@ const categories = [
     title: 'Cartas de menú',
     intro: 'La primera impresión también se disfruta. Presentá tu propuesta gastronómica con cartas elegantes, resistentes y confeccionadas en ecocuero.',
     products: [
+      ['Línea Nápoles', 'napoles.png', 'napoles-1.png', 'napoles-2.png', 'napoles-3.png', 'napoles-4.png', 'IMG-20261130-WA0014.jpg', 'IMG-20261130-WA0015.jpg', 'IMG-20261130-WA0016.jpg'],
       ['Línea Classic', 'classic.png', 'classic-2.png', 'classic-3.png', 'classic-4.png', 'classic-5.png', 'classic-6.png'],
       ['Línea Milano', 'milano.png', 'milano-1.png', 'milano-2.png', 'milano-3.png', 'milano-4.png', 'milano-5.png', 'milano-6.png', 'milano-7.png', 'milano-8.png', 'milano-9.png', 'milano-10.png', 'milano-11.png', 'milano-12.png', 'milano-13.png', 'milano-14.png', 'milano-15.png', 'milano-16.png', 'milano_18.png', 'milano-19.png', 'milano-20.png', 'milano-21.png', 'milano_22.png'],
-      ['Línea Nápoles', 'napoles.png', 'napoles-1.png', 'napoles-2.png', 'napoles-3.png', 'napoles-4.png'],
       ['Línea Norton', 'norton.png', 'norton-1.png', 'norton-2.png'],
       ['Milano Línea Angosta', 'Milano-linea-angosta.png', 'milano-linea-angosta-2.png'],
       ['Menú Translúcido', 'menu-traslucido-01.png', 'menu-traslucido-02.png', 'menu-traslucido-03.png'],
@@ -81,10 +81,7 @@ const videos = [
   'AQNSjtGcsacp3q-IfV0je7axSjnGhG95AoLZRti-zc0uk6VAGVw4BbbtIBdfbhPAJAIaMIrHKMdOx_PnGIsTdPiorMHWgA7F.mp4',
   'AQNIqgjPgc7B__75RiNiUDgJ0kZoWcBzln2z0xCROKs6t9qdTIJSkL2NMWsGQgSjbYk90QH80Dp24XAQmS6RinptdDEYy4Z2.mp4',
   'AQMzPQvsaqh_FpAoxznEAxMTGFtLKG0-22u3SwAuv9-ZJRLfuPrqurjdBMXB7ktMtz1iWgHHP_WwPM49O0hL9sFmfGSxXdlo.mp4',
-  'AQOgcCZNY-JOyv0MXCrWdSOdseTcWSa08_iLUwtTTWMLACsm86x0ofGU2cZzs_OTZin0j43NbVbV2WThO4Fax477i9uGpDfe.mp4',
-  'AQMGVnjb8KwxwPO2yiqKloqNfQeJdGbZasTq2TLFmqg05vgy0kxHupXFZDe0CGNPjIxwqo2vnCbNdweAMwUtdfoqVAAup9q2.mp4',
-  'AQMN9IJxO2vPT_BkZ63fNZAQTd12EDGyYbjw9rEhVsweiWkESnAhSNWnIwVrd8YFhpRoaUtoAfadeMRNENeMpkasMqp86jcz.mp4',
-  'AQOPtR3NGTiuZHbUuNIFQeqmnYeXKUnLSmZq7fjN_s44X8Y9H-DnLvuNiycESGhG6Y8lmUbN0fuXwgiyr-_-mFJ_v4Nq1ycN.mp4'
+  'AQOgcCZNY-JOyv0MXCrWdSOdseTcWSa08_iLUwtTTWMLACsm86x0ofGU2cZzs_OTZin0j43NbVbV2WThO4Fax477i9uGpDfe.mp4'
 ]
 
 const app = document.querySelector<HTMLDivElement>('#app')!
